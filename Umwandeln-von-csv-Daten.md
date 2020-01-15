@@ -1,6 +1,6 @@
-# Beispiel
+# Funktionierendes Beispiel
 
-
+Alle nötigen Dateien sind unter [[examples/csv|https://github.com/Carbon4PUR/mapping/tree/testGlobalModel/examples/csv]] in der Branch "testGlobalModel" zu finden.# Format einer einfachen geojson-Datei
 
 # csv2GeoJSON
 Im Vergleich zum geojson-Objekt muss nur eine Bibliothek geladen werden, die eine csv-Datei automatisch in GeoJSON umwandeln kann:
