@@ -1,4 +1,5 @@
 # Funktionierendes Beispiel
+Alle nötigen Dateien sind unter [[examples/geojson_lines|https://github.com/Carbon4PUR/mapping/tree/testGlobalModel/examples/geojson_lines]] in der Branch "testGlobalModel" zu finden.
 
 # Format des geojson
 
