@@ -86,4 +86,13 @@ fetch('data.json')
   .then(showDataLayer)
 ```
 
+circleMarker haben eine feste Pixelgröße auf dem Bildschirm, egal in welchem Zoom-Level man sich befindet. Wenn man einen Kreis mit einer geografischen Größe (in Metern) haben will, kann man die Funktion wie folgt anpassen:
+```js
+return L.circle(latlng, 4000, { // radius expected in m
+                fillColor: feature.properties.color,
+                weight: 0,
+                fillOpacity: 0.4
+            })
+```
+
 Die komplette Datei ist im Ordner "[examples/geojson](https://github.com/Carbon4PUR/mapping/tree/testGlobalModel/examples/geojson)" zu finden
