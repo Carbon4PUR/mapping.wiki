@@ -1,3 +1,6 @@
+# HTML
+Zusätzlich wird die leaflet-sidebar2 Bibliothek geladen, und beispielhaft ein Tab definiert, in dem Text steht.
+Das Info-Icon wird per svg inline definiert. Für das Styling wird Bulma verwendet.
 ```html
 <!DOCTYPE html>
 <html lang="en-EN">
@@ -85,6 +88,7 @@
 </html>
 ```
 # CSS
+Das Standard-Layout der Sidebar hat runde Ecken und Abstand vom Rand, ich will aber eine wirkliche Seitenleiste.
 ```css
 #map {
     position: absolute;
@@ -116,6 +120,7 @@ body .sidebar-tabs {
 }
 ```
 # JS
+Das Sidebar-Objekt wird geladen und als Gimmick ein Layout-Objekt erstellt, dass ein Umschalten zwischen den Karten-Layouts erlaubt.
 ```js
 // define global variables
 let map
