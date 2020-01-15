@@ -1,4 +1,4 @@
-# Funktionierendes Beispiel:
+# Funktionierendes Beispiel
 
 Alle nötigen Dateien sind unter [[examples/min_map|https://github.com/Carbon4PUR/mapping/tree/testGlobalModel/examples/min_map]] in der Branch "testGlobalModel" zu finden.
 Diese können lokal gespeichert (download zip) und dann die index.html mit dem Browser geöffnet werden.
