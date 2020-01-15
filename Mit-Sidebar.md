@@ -1,3 +1,7 @@
+# Dateien
+
+Alle nötigen Dateien sind unter [[examples/map_sidebar|https://github.com/Carbon4PUR/mapping/tree/testGlobalModel/examples/map_sidebar]] in der Branch "testGlobalModel" zu finden.
+
 # HTML
 Zusätzlich wird die leaflet-sidebar2 Bibliothek geladen, und beispielhaft ein Tab definiert, in dem Text steht.
 Das Info-Icon wird per svg inline definiert. Für das Styling wird Bulma verwendet.
