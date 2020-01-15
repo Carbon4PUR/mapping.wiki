@@ -86,4 +86,4 @@ fetch('data.json')
   .then(showDataLayer)
 ```
 
-Die komplette Datei ist im Ordner "examples/geojson" zu finden
+Die komplette Datei ist im Ordner "[examples/geojson](https://github.com/Carbon4PUR/mapping/tree/testGlobalModel/examples/geojson)" zu finden
