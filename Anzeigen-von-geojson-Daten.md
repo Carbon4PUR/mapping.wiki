@@ -1,4 +1,6 @@
-# Format einer einfachen geojson-Datei
+# Funktionierendes Beispiel
+
+Alle nötigen Dateien sind unter [[examples/geojson|https://github.com/Carbon4PUR/mapping/tree/testGlobalModel/examples/geojson]] in der Branch "testGlobalModel" zu finden.# Format einer einfachen geojson-Datei
 
 ```json
 {
@@ -94,5 +96,3 @@ return L.circle(latlng, 4000, { // radius expected in m
                 fillOpacity: 0.4
             })
 ```
-
-Die komplette Datei ist im Ordner "[examples/geojson](https://github.com/Carbon4PUR/mapping/tree/testGlobalModel/examples/geojson)" zu finden
