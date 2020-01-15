@@ -7,4 +7,6 @@
 ## Schnelle Einführung in das Laden von geojson-Daten oder csv-Dateien
 [[Anzeigen von geojson-Daten]]
 
+[[Linien bzw. Pipelines]]
+
 [[Umwandeln von csv-Daten]]
