@@ -1,3 +1,7 @@
+# Funktionierendes Beispiel:
+
+Alle nötigen Dateien sind unter [[examples/min_map|https://github.com/Carbon4PUR/mapping/tree/testGlobalModel/examples/min_map]] in der Branch "testGlobalModel" zu finden.
+
 # HTML
 
 Eine html-Datei (am besten index.html) erstellen, mit mindestens folgendem Inhalt:
